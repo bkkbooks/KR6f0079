@@ -1,0 +1,46 @@
+canonical_identifier: bkk:krp/KR6f0079/T/v1
+canonical_location: https://kanripo.org/bkk/KR6f0079/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 1, filename: KR6f0079_001-T.yaml, hash: 'sha256:a27469fed112e2548e5a7066c59d3ea8758df087f14ba3c9933d857cc0895189'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6f0079_001-T.markers.yaml, hash: 'sha256:ea94a3f27366a73b03217270f791089bcde176fd7b8b7eabc0132d0b4ccce18a'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 14116
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6f0079_T_001-0472c07.h.1
+    span:
+    - body
+    - 0
+    - 14116
+  label: 觀經義賢問愚答鈔
+  type: section
+  level: 2
+metadata:
+  title: 觀經義賢問愚答鈔
+  identifiers:
+    krp: KR6f0079
+    canon: T
+    vol: '57'
+    'no': 2208B
+  tags:
+    kr-categories: KR6f
+  source:
+    repository: tls-texts
+    path: data/tls/KR6f0079.xml
+  edition:
+    short: T
+hash: sha256:a73fa2a43435b359ee2b9ba7dd4527d1834b1a2402c6f86bd166c24fbc985c8b
